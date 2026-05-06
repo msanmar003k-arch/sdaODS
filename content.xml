@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260506161109KKE64O</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026050616110995NTLY</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Sda Crecimiento sostenible ODS</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778074666302</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1778074652674-1zcknvi9d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación de descripción del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación de descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación de descripción del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778074652674-1zcknvi9d</odePageId>
+      <odeBlockId>block-1778074879135-8kngg1f9a</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778074652674-1zcknvi9d</odePageId>
+          <odeBlockId>block-1778074879135-8kngg1f9a</odeBlockId>
+          <odeIdeviceId>idevice-1778074879128-y9fb3semn</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778074879128-y9fb3semn" title="" href="{{context_path}}/content/resources/ods.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/ods.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778074879128-y9fb3semn","img_0":{"img":"{{context_path}}/content/resources/ods.jpg","thumbnail":"{{context_path}}/content/resources/ods.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778074652674-1zcknvi9d</odePageId>
+      <odeBlockId>block-1778074977341-hq5szaexw</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778074652674-1zcknvi9d</odePageId>
+          <odeBlockId>block-1778074977341-hq5szaexw</odeBlockId>
+          <odeIdeviceId>idevice-1778074977338-6f0f25pml</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Centro de interés o temática: 4º ESO  consumo responsable ODS<br />Incluye el nivel al que va dirigido:4º ESO C<br />Incluye la temporalización aproximada:2 trimestre segunda quincena de febrero  3 hora<br />Metodología activa y cooperativa en grupo de 3 a 5 personas: Grupro 3 a 5 personas<br /> <br />Incluye área(s) o materia(s) implicadas: Economía y Emprendimiento 4º ESO<br />Incluye el idioma: Español <br />descripción general de lo que se pretende que el alumnado aprenda o trabaje: ODS CONSUMO RESPONSABLE<br />Asignatura economía 4 ESO. Se cuelga en classroom que es la plataforma que utilizamos para compartir, crear contenidos y conocimientos.<br />Vamos a trabajar la REA  el planteamiento de una tarea a tres niveles, donde en el nivel inicial tenemos una batería de ejercicios, estos forma parte de una actividad que serán de inicio, desarrollo…etc y todas estas actividades forman parte de una producto final llamado tarea.<br />Tarea: Consumo Responsable<br />Actividad de iniciación: Consumimos( tenemos varios ejercicios La publicidad que nos rodea. Analizamos distintos anuncios)<br />Actividad de desarrollo:<br />- la publicidad que nos rodea (varios ejercicios)  <br />-Tipos de publicidad (varios ejercicios)<br />-Tipos de técnicas de publicidad (varios ejercicios)<br />Criterios que vamos a tener en cuenta:<br />-Utiliza el vocabulario adecuado<br />-Presenta el contenido de forma adecuada.<br />-Realiza una exposición adecuada del trabajo.<br />-Identifica que son las 3R<br />-Identifica los elementos de la publicidad que nos rodea<br />-Identifica los tipos de publicidad.<br />-Identifica las técnicas de publicidad utilizadas.<br />Recursos: vamos a necesitar los carritos de los portátiles, la pantalla y el ordenador.<br />Utilizaremos<br />Utilizaremos distintas evidencias mediante una rúbrica a  niveles que se le cuelga.</p>
+<p>Reflexiona y argumenta su elección teniendo en cuenta la rutina de pensamiento realizada en la tarea 1.1:<br /> <br />En esta situación de aprendizaje dirigida a 4º ESO C, el alumnado trabaja el consumo responsable a través del análisis de la publicidad que les rodea. Se estructura en actividades de iniciación y desarrollo, con una metodología activa y cooperativa en grupos de 3 a 5 personas. Se utilizan recursos digitales como Classroom y portátiles, y se culmina en una tarea final evaluada mediante rúbrica. Además, se abordan contenidos clave como los tipos de publicidad, sus técnicas y la relación con las 3R dentro de los ODS.<br />Aplicar la rutina del pensamiento en esta situación de aprendizaje permite no solo organizar la reflexión docente, sino también promover en el alumnado una actitud más consciente, crítica y comprometida con el consumo responsable, alineada con los Objetivos de Desarrollo Sostenible.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778074977338-6f0f25pml","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Centro de interés o temática: 4º ESO  consumo responsable ODS<br />Incluye el nivel al que va dirigido:4º ESO C<br />Incluye la temporalización aproximada:2 trimestre segunda quincena de febrero  3 hora<br />Metodología activa y cooperativa en grupo de 3 a 5 personas: Grupro 3 a 5 personas<br /> <br />Incluye área(s) o materia(s) implicadas: Economía y Emprendimiento 4º ESO<br />Incluye el idioma: Español <br />descripción general de lo que se pretende que el alumnado aprenda o trabaje: ODS CONSUMO RESPONSABLE<br />Asignatura economía 4 ESO. Se cuelga en classroom que es la plataforma que utilizamos para compartir, crear contenidos y conocimientos.<br />Vamos a trabajar la REA  el planteamiento de una tarea a tres niveles, donde en el nivel inicial tenemos una batería de ejercicios, estos forma parte de una actividad que serán de inicio, desarrollo…etc y todas estas actividades forman parte de una producto final llamado tarea.<br />Tarea: Consumo Responsable<br />Actividad de iniciación: Consumimos( tenemos varios ejercicios La publicidad que nos rodea. Analizamos distintos anuncios)<br />Actividad de desarrollo:<br />- la publicidad que nos rodea (varios ejercicios)  <br />-Tipos de publicidad (varios ejercicios)<br />-Tipos de técnicas de publicidad (varios ejercicios)<br />Criterios que vamos a tener en cuenta:<br />-Utiliza el vocabulario adecuado<br />-Presenta el contenido de forma adecuada.<br />-Realiza una exposición adecuada del trabajo.<br />-Identifica que son las 3R<br />-Identifica los elementos de la publicidad que nos rodea<br />-Identifica los tipos de publicidad.<br />-Identifica las técnicas de publicidad utilizadas.<br />Recursos: vamos a necesitar los carritos de los portátiles, la pantalla y el ordenador.<br />Utilizaremos<br />Utilizaremos distintas evidencias mediante una rúbrica a  niveles que se le cuelga.</p>\n<p>Reflexiona y argumenta su elección teniendo en cuenta la rutina de pensamiento realizada en la tarea 1.1:<br /> <br />En esta situación de aprendizaje dirigida a 4º ESO C, el alumnado trabaja el consumo responsable a través del análisis de la publicidad que les rodea. Se estructura en actividades de iniciación y desarrollo, con una metodología activa y cooperativa en grupos de 3 a 5 personas. Se utilizan recursos digitales como Classroom y portátiles, y se culmina en una tarea final evaluada mediante rúbrica. Además, se abordan contenidos clave como los tipos de publicidad, sus técnicas y la relación con las 3R dentro de los ODS.<br />Aplicar la rutina del pensamiento en esta situación de aprendizaje permite no solo organizar la reflexión docente, sino también promover en el alumnado una actitud más consciente, crítica y comprometida con el consumo responsable, alineada con los Objetivos de Desarrollo Sostenible.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778075155846-dvpt62qai</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recomendaciones de seguridad</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recomendaciones de seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Recomendaciones de seguridad</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778075155846-dvpt62qai</odePageId>
+      <odeBlockId>block-1778075408617-0tvokv6wu</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778075155846-dvpt62qai</odePageId>
+          <odeBlockId>block-1778075408617-0tvokv6wu</odeBlockId>
+          <odeIdeviceId>idevice-1778075408614-lwqk4x6pi</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778075408614-lwqk4x6pi" title="" href="{{context_path}}/content/resources/Seguridad-Informática-qué-es-y-cómo-garantizarla.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Seguridad-Informática-qué-es-y-cómo-garantizarla.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778075408614-lwqk4x6pi","img_0":{"img":"{{context_path}}/content/resources/Seguridad-Informática-qué-es-y-cómo-garantizarla.jpg","thumbnail":"{{context_path}}/content/resources/Seguridad-Informática-qué-es-y-cómo-garantizarla.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778075155846-dvpt62qai</odePageId>
+      <odeBlockId>block-1778075476680-l3nkh75vh</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778075155846-dvpt62qai</odePageId>
+          <odeBlockId>block-1778075476680-l3nkh75vh</odeBlockId>
+          <odeIdeviceId>idevice-1778075476677-nzrccdf5q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><strong>Consejos para proteger tus datos</strong><br />1.  No compartas información personal en redes sociales: Evita publicar detalles como tu<br />dirección, número de teléfono o información financiera.<br />2.  Usa contraseñas seguras: Asegúrate de que tus contraseñas sean una combinación de<br />letras, números y símbolos para hacerlas más difíciles de adivinar.<br />3.  No aceptes solicitudes de desconocidos: Solo conecta con personas que conoces y en<br />quienes confías.<br />4.  Revisa la configuración de privacidad: Ajusta las configuraciones de privacidad de tus<br />cuentas para limitar quién puede ver tu información.<br />5.  Piensa antes de publicar: Considera las posibles consecuencias de lo que compartes en<br />línea.<br />6.  Actualiza tus dispositivos regularmente: Mantén tu software y aplicaciones actualizados<br />para protegerte de vulnerabilidades de seguridad.<br />7.  Usa autenticación de dos factores: Activa esta capa adicional de seguridad para proteger<br />tus cuentas de accesos no autorizados.<br />8.  Ten cuidado con los correos electrónicos de phishing: No hagas clic en enlaces ni<br />descargues archivos de remitentes desconocidos.<br />9.  Usa una red privada virtual (VPN): Protege tu conexión a internet cuando uses redes Wi-Fi<br />públicas.<br />10. Realiza copias de seguridad regularmente: Guarda copias de tus datos importantes en<br />un lugar seguro para evitar pérdidas.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778075476677-nzrccdf5q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><strong>Consejos para proteger tus datos</strong><br />1.  No compartas información personal en redes sociales: Evita publicar detalles como tu<br />dirección, número de teléfono o información financiera.<br />2.  Usa contraseñas seguras: Asegúrate de que tus contraseñas sean una combinación de<br />letras, números y símbolos para hacerlas más difíciles de adivinar.<br />3.  No aceptes solicitudes de desconocidos: Solo conecta con personas que conoces y en<br />quienes confías.<br />4.  Revisa la configuración de privacidad: Ajusta las configuraciones de privacidad de tus<br />cuentas para limitar quién puede ver tu información.<br />5.  Piensa antes de publicar: Considera las posibles consecuencias de lo que compartes en<br />línea.<br />6.  Actualiza tus dispositivos regularmente: Mantén tu software y aplicaciones actualizados<br />para protegerte de vulnerabilidades de seguridad.<br />7.  Usa autenticación de dos factores: Activa esta capa adicional de seguridad para proteger<br />tus cuentas de accesos no autorizados.<br />8.  Ten cuidado con los correos electrónicos de phishing: No hagas clic en enlaces ni<br />descargues archivos de remitentes desconocidos.<br />9.  Usa una red privada virtual (VPN): Protege tu conexión a internet cuando uses redes Wi-Fi<br />públicas.<br />10. Realiza copias de seguridad regularmente: Guarda copias de tus datos importantes en<br />un lugar seguro para evitar pérdidas.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778075219789-dochumjrk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto Final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto Final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778075219789-dochumjrk</odePageId>
+      <odeBlockId>block-1778075682585-ztw5tt0ss</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778075219789-dochumjrk</odePageId>
+          <odeBlockId>block-1778075682585-ztw5tt0ss</odeBlockId>
+          <odeIdeviceId>idevice-1778075682582-j37cvipbb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Buenas Gonzalo:</p>
+<p>En primer lugar, quiero felicitarte por la claridad y el tono respetuoso de la propuesta, haces un buen uso de la netiqueta, ya que te diriges al claustro de forma cordial, explicas bien las ideas y solicitas opinión de manera abierta. </p>
+<p>La propuesta , me parece organizada y con intención de mejorar la comunicación en el centro. Sin embargo, veo un posible punto negativo en el uso del grupos de WhatsApp para el profesorado: puede generar saturación de mensajes y dificultar la separación entre la vida personal y laboral, además de no ser el canal más adecuado para comunicaciones oficiales. </p>
+<p>Yo utilizo habitualmente es Classroom. La considero muy útil porque centraliza la comunicación , permite dejar constancia escrita de los mensajes y facilita la organización de materiales y avisos sin depender de aplicaciones de mensajería instantánea lo que reduce la sobrecarga y mejora el seguimiento de la información </p>
+<p>Gracias por compartir la propuesta , me parece buen punto de partida. </p>
+<p>Un saludo. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778075682582-j37cvipbb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Buenas Gonzalo:</p>\n<p>En primer lugar, quiero felicitarte por la claridad y el tono respetuoso de la propuesta, haces un buen uso de la netiqueta, ya que te diriges al claustro de forma cordial, explicas bien las ideas y solicitas opinión de manera abierta. </p>\n<p>La propuesta , me parece organizada y con intención de mejorar la comunicación en el centro. Sin embargo, veo un posible punto negativo en el uso del grupos de WhatsApp para el profesorado: puede generar saturación de mensajes y dificultar la separación entre la vida personal y laboral, además de no ser el canal más adecuado para comunicaciones oficiales. </p>\n<p>Yo utilizo habitualmente es Classroom. La considero muy útil porque centraliza la comunicación , permite dejar constancia escrita de los mensajes y facilita la organización de materiales y avisos sin depender de aplicaciones de mensajería instantánea lo que reduce la sobrecarga y mejora el seguimiento de la información </p>\n<p>Gracias por compartir la propuesta , me parece buen punto de partida. </p>\n<p>Un saludo. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778075231394-szlhxcpck</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas de clase</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de clase</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778075231394-szlhxcpck</odePageId>
+      <odeBlockId>block-1778075746559-ekca5tloa</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778075231394-szlhxcpck</odePageId>
+          <odeBlockId>block-1778075746559-ekca5tloa</odeBlockId>
+          <odeIdeviceId>idevice-1778075746554-15l8f9ci1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Podemos visitarla en el siguiente enlace </p>
+<p><a href="https://www.symbaloo.com/shared/AAAAA9PTu3UAA41_W3OeTg==">https://www.symbaloo.com/shared/AAAAA9PTu3UAA41_W3OeTg==</a></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778075746554-15l8f9ci1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Podemos visitarla en el siguiente enlace </p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAA9PTu3UAA41_W3OeTg==\">https://www.symbaloo.com/shared/AAAAA9PTu3UAA41_W3OeTg==</a></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778075231394-szlhxcpck</odePageId>
+      <odeBlockId>block-1778075991120-hs68kat47</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778075231394-szlhxcpck</odePageId>
+          <odeBlockId>block-1778075991120-hs68kat47</odeBlockId>
+          <odeIdeviceId>idevice-1778075991118-iombv0ss0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778075991118-iombv0ss0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778075248711-swyah8pvm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Organización temporal </pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Organización temporal </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778075248711-swyah8pvm</odePageId>
+      <odeBlockId>block-1778076156867-ckpadiibz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778075248711-swyah8pvm</odePageId>
+          <odeBlockId>block-1778076156867-ckpadiibz</odeBlockId>
+          <odeIdeviceId>idevice-1778076156865-gb06nr24r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1onJgaPHyZL4G3kukBIvL-P7-8oxwmYvhGkAz4g2f28s/edit?usp=sharing">https://docs.google.com/document/d/1onJgaPHyZL4G3kukBIvL-P7-8oxwmYvhGkAz4g2f28s/edit?usp=sharing</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778076156865-gb06nr24r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1onJgaPHyZL4G3kukBIvL-P7-8oxwmYvhGkAz4g2f28s/edit?usp=sharing\">https://docs.google.com/document/d/1onJgaPHyZL4G3kukBIvL-P7-8oxwmYvhGkAz4g2f28s/edit?usp=sharing</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778075275087-omqi2pnkv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778075275087-omqi2pnkv</odePageId>
+      <odeBlockId>block-1778076224604-3oslm5gwn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>technology</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778075275087-omqi2pnkv</odePageId>
+          <odeBlockId>block-1778076224604-3oslm5gwn</odeBlockId>
+          <odeIdeviceId>idevice-1778076224603-yd05fts6n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Instrumento de evaluación puede pinchar en el siguiente enlace </p>
+<p>https://docs.google.com/document/d/1sjcrgbOeYj2I-YZHIQGpYKg0WHsn6nmTNUH4FZq6e1s/edit?usp=sharing</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778076224603-yd05fts6n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Instrumento de evaluación puede pinchar en el siguiente enlace </p>\n<p>https://docs.google.com/document/d/1sjcrgbOeYj2I-YZHIQGpYKg0WHsn6nmTNUH4FZq6e1s/edit?usp=sharing</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778076322526-9r3i6nevo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Concreción curricular</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Concreción curricular</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778076322526-9r3i6nevo</odePageId>
+      <odeBlockId>block-1778076336567-0aggb4oo5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778076322526-9r3i6nevo</odePageId>
+          <odeBlockId>block-1778076336567-0aggb4oo5</odeBlockId>
+          <odeIdeviceId>idevice-1778076336565-21mwtuvm7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Programación didáctica en el siguiente enlace:</p>
+<p>https://drive.google.com/file/d/1d1-B5R17wFMN3-CJtVSSH2aH7aufU6D5/view?usp=sharing</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778076336565-21mwtuvm7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Programación didáctica en el siguiente enlace:</p>\n<p>https://drive.google.com/file/d/1d1-B5R17wFMN3-CJtVSSH2aH7aufU6D5/view?usp=sharing</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
